@@ -1,5 +1,5 @@
 <template>
-  <section class="relative overflow-hidden bg-[#0b1f14] px-5 py-20 md:px-10">
+  <section id="tentang-kami" class="relative overflow-hidden bg-[#0b1f14] px-5 py-20 md:px-10">
     <!-- Dekorasi -->
     <div class="pointer-events-none absolute -left-24 top-20 h-[400px] w-[400px] rounded-full bg-[#1faf38]/15 blur-[130px]"></div>
     <div class="pointer-events-none absolute right-0 bottom-10 h-[300px] w-[300px] rounded-full bg-[#a9e6b6]/10 blur-[110px]"></div>

@@ -1,5 +1,5 @@
 <template>
-  <section class="relative overflow-hidden bg-[#0b1f14] px-5 py-20 md:px-10">
+  <section id="cara-pesan" class="relative overflow-hidden bg-[#0b1f14] px-5 py-20 md:px-10">
     <!-- Dekorasi -->
     <div class="pointer-events-none absolute -right-20 top-0 h-[380px] w-[380px] rounded-full bg-[#1faf38]/15 blur-[130px]"></div>
 
